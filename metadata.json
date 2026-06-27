@@ -1,0 +1,6 @@
+{
+  "name": "One Educate One Initiative",
+  "description": "The official website for ONE EDUCATE ONE (OEO) INITIATIVE. A community-driven NGO dedicated to reducing the number of out-of-school children in Arewa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

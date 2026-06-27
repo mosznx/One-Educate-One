@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-brand-primary: #1E3A8A; /* Navy blue */
+  --color-brand-accent: #E15B35; /* Orange/Coral CTA */
+  --color-brand-teal: #14B8A6; /* Teal card */
+  --color-brand-yellow: #EAB308; /* Yellow card */
+  --color-brand-coral: #F43F5E; /* Coral card */
+  --color-brand-bg: #FCFAF7; /* Warm background */
+}
+
+/* Custom scrollbar and smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
